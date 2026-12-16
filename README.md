@@ -15,7 +15,7 @@ An AI-powered learning platform built with Next.js, Tailwind CSS, and MongoDB.
 - **Framework**: Next.js 14 (App Router)
 - **Styling**: Tailwind CSS
 - **Database**: MongoDB (Mongoose)
-- **Authentication**: NextAuth.js
+- **Authentication**: Custom application authentication flows (see app/api for implementation)
 - **UI**: Custom cyber/neon design system
 
 ## Getting Started
@@ -32,14 +32,16 @@ cp .env.local.example .env.local
 npm run dev
 ```
 
-Open [http://localhost:3001](http://localhost:3001) in your browser.
+Open [http://localhost:3000](http://localhost:3000) in your browser (the default Next.js development port).
 
 ## Environment Variables
 
 ```
 MONGODB_URI=your_mongodb_connection_string
-NEXTAUTH_SECRET=your_nextauth_secret
-NEXTAUTH_URL=http://localhost:3001
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your_email@example.com
+SMTP_PASS=your_smtp_app_password
 ```
 
 ## Project Structure
